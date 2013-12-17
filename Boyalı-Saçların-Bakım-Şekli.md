@@ -17,18 +17,27 @@ Boyalı saçların sağlığını korumak için mutlaka nemlendirme yapılmalıd
 ## Boyadan Yıpranmış Saçlara Bakım
 
 
-Yıpranmış Saçlara Doğal Bakım 
+Yıpranmış Saçlara Doğal Bakım
+
 • iki yemek kaşığı fındık yağı
+
 • bir tatlı kaşığı elma sirkesi
+
 • bir ampul b vitamini,
+
 • bir tatlı kaşığı çörek otu yağı
+
 Karışımı bir kap içinde karıştırarak; saçlarınızın bütün bölgelerine sürebilirsiniz. 20 dakika bekletip yıkamanız gerekir. Saçlara bakım yapan bu maske; aynı zamanda parlak ve canlı saçlar yaratır.
 
 
 Boyadan Yıpranmış Saçlar İçin Saç Bakımı
+
 • iki yumurta
+
 • iki yemek kaşığı badem yağı
+
 • Bir kapak jojoba yağı
+
 Yumurtaların sarısı ile yapılan karışıma badem yağı ve jojoba yağı eklendiğinde; boyadan yıpranmış saçlar yumuşak ve parlak hale gelir. Bir saat beklettikten sonra bitkisel bir şampuan yardımı ile yıkayabilirsiniz.
 
 
